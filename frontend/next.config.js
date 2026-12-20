@@ -7,8 +7,5 @@ const nextConfig = {
     // Type errors don't block production build
     ignoreBuildErrors: true,
   },
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
 }
 module.exports = nextConfig
