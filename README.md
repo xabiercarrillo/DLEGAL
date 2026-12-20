@@ -38,22 +38,22 @@ nano .env
 Variables mínimas a configurar en `.env`:
 ```env
 # Seguridad (CAMBIAR OBLIGATORIO)
-SECRET_KEY=genera-clave-aleatoria-de-64-chars-aqui
+SECRET_KEY=<completar en tu .env — nunca en el repo>
 
 # Super Admin
-FIRST_SUPERUSER_EMAIL=xabiercarrillo@gmail.com
-FIRST_SUPERUSER_PASSWORD=DLEGAL
+FIRST_SUPERUSER_EMAIL=<completar en tu .env — nunca en el repo>
+FIRST_SUPERUSER_PASSWORD=<completar en tu .env — nunca en el repo>
 
 # Email (Resend - https://resend.com — plan free: 3.000 emails/mes)
-RESEND_API_KEY=re_xxxxxxxxxxxx
+RESEND_API_KEY=<completar en tu .env — nunca en el repo>
 
 # Opcional: WhatsApp (Twilio)
 TWILIO_ACCOUNT_SID=
 TWILIO_AUTH_TOKEN=
-TWILIO_WHATSAPP_FROM=whatsapp:+14155238886
+TWILIO_WHATSAPP_FROM=<completar en tu .env — nunca en el repo>
 
 # Opcional: IA
-OPENAI_API_KEY=sk-...
+OPENAI_API_KEY=<completar en tu .env — nunca en el repo>
 ```
 
 ### 5. Levantar la aplicación
@@ -74,13 +74,8 @@ curl http://localhost/health  # debe responder JSON
 
 ## 🔐 Accesos del sistema
 
-| Usuario | Email | Contraseña | Rol |
-|---------|-------|------------|-----|
-| Super Admin | xabiercarrillo@gmail.com | DLEGAL | Super Admin |
-| Demo Admin | admin@xlegal.com.py | Admin2024! | Firm Admin |
-| Demo Abogado | abogado@demo.com.py | Demo2024! | Lawyer |
-
-> ⚠️ Cambiar todas las contraseñas en producción.
+Los usuarios iniciales se crean con las variables `FIRST_SUPERUSER_EMAIL` y `FIRST_SUPERUSER_PASSWORD` de tu `.env`.
+Las cuentas de demostración se definen en la semilla de la base: elegí contraseñas propias y no las publiques.
 
 ---
 
